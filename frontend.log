@@ -1,0 +1,307 @@
+
+> materially-free-react-admin-template@3.0.0 start
+> vite --host 0.0.0.0
+
+
+  VITE v5.4.19  ready in 537 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://192.168.60.118:3000/
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+8:11:50 AM [vite] hmr update /src/views/SEMIREPORT/SemiImageInspec/Table/ImageInfoModal.jsx, /src/index.css
+8:11:52 AM [vite] hmr update /src/views/SEMIREPORT/SemiImageInspec/Table/ImageInfoModal.jsx, /src/index.css
+8:12:01 AM [vite] hmr update /src/views/SEMIREPORT/SemiImageInspec/Table/ImageInfoModal.jsx, /src/index.css
+8:12:08 AM [vite] hmr update /src/views/SEMIREPORT/SemiImageInspec/Table/ImageInfoModal.jsx, /src/index.css
+8:13:15 AM [vite] hmr update /src/views/SEMIREPORT/SemiImageInspec/Table/ImageInfoModal.jsx, /src/index.css
+11:28:36 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx
+11:29:53 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx
+6:31:39 PM [vite] warning: Duplicate key "color" in object literal
+637|            padding: '0 4px',
+638|            fontSize: 12,
+639|            color: '#1677ff',
+   |            ^
+640|            lineHeight: 1,
+641|            zIndex: 2,
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/MovementHistory/index.jsx
+6:31:39 PM [vite] warning: Duplicate key "lineHeight" in object literal
+638|            fontSize: 12,
+639|            color: '#1677ff',
+640|            lineHeight: 1,
+   |            ^
+641|            zIndex: 2,
+642|            pointerEvents: 'none'
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/MovementHistory/index.jsx
+6:31:40 PM [vite] warning: Duplicate key "color" in object literal
+218|            padding: '0 4px',
+219|            fontSize: 12,
+220|            color: '#1677ff',
+   |            ^
+221|            lineHeight: 1,
+222|            zIndex: 2,
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/DeviceOperationInquiry/index.jsx
+6:31:40 PM [vite] warning: Duplicate key "lineHeight" in object literal
+219|            fontSize: 12,
+220|            color: '#1677ff',
+221|            lineHeight: 1,
+   |            ^
+222|            zIndex: 2,
+223|            pointerEvents: 'none'
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/DeviceOperationInquiry/index.jsx
+9:17:21 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+9:17:31 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx
+9:17:44 AM [vite] Internal server error: Failed to resolve import "./Table/MatchingLotBmuLotSipTable" from "src/views/MatchingLotBmuLotSip/index.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/MatchingLotBmuLotSip/index.jsx:12:38
+  25 |  import { GridColumnIcon } from "@glideapps/glide-data-grid";
+  26 |  import { useTranslation } from "react-i18next";
+  27 |  import MatchingLotBmuLotSipTable from "./Table/MatchingLotBmuLotSipTable";
+     |                                         ^
+  28 |  import CustomActionButtons from "component/Buttons/CustomActionButtons";
+  29 |  import { HOST_API_SERVER } from "services/config";
+      at TransformPluginContext._formatError (file:///root/MESREPORT/MESREPORT/frontend1/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///root/MESREPORT/MESREPORT/frontend1/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///root/MESREPORT/MESREPORT/frontend1/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///root/MESREPORT/MESREPORT/frontend1/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 12)
+      at async TransformPluginContext.transform (file:///root/MESREPORT/MESREPORT/frontend1/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///root/MESREPORT/MESREPORT/frontend1/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///root/MESREPORT/MESREPORT/frontend1/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+9:18:29 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+9:18:29 AM [vite] page reload src/views/MatchingLotBmuLotSip/Table/JigTable.jsx
+9:21:09 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:21:17 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:21:59 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:22:23 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:22:37 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:22:44 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:22:52 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:22:59 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:23:04 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:23:07 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:23:16 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:29:51 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+9:29:53 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+11:15:00 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+11:15:07 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+11:16:32 AM [vite] hmr update /src/views/Login/AuthLogin.jsx, /src/index.css, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/SETTING/SettingBobcat1/index.jsx, /src/views/AgingHistory/index.jsx, /src/views/BmuHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/QrcodeAoi/index.jsx, /src/views/QrcodeAoi/Table/BcrDetailModal.jsx, /src/views/CheckBincodeUpacking/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/components/TestDataSummary.jsx, /src/views/SEMIREPORT/SemiMoldHis/index.jsx, /src/views/SEMIREPORT/SemiImageInspec/index.jsx, /src/views/SEMIREPORT/SemimarkingHis/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx, /src/views/BINCODEHIS/index.jsx, /src/views/SEMIREPORT/NVTTransmissinonHis/index.jsx, /src/views/PSGINSPECTTION/PsgSpiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgSpiImageInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiImageInspection/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/components/SeachLog.jsx, /src/views/SEMIREPORT/SemiSpiAoiHis/index.jsx, /src/views/SEMIREPORT/QrHistory/index.jsx, /src/views/Inquiry/MovementHistory/index.jsx, /src/views/Inquiry/DeviceOperationInquiry/index.jsx, /src/views/SEMIREPORT/SemiFPCBHis/index.jsx, /src/views/BenHistory/index.jsx, /src/views/JigHistory/index.jsx, /src/views/MoldHistory/index.jsx, /src/views/SEMIREPORT/SemiSpiInspec/index.jsx, /src/views/SipBmuLot/index.jsx, /src/views/QrSipLotHistory/index.jsx, /src/views/SEMIREPORT/OQC2QtyCheck/index.jsx, /src/views/SEMIREPORT/SemiUfHis/index.jsx, /src/views/SawHistory/index.jsx, /src/views/AutoDefluxHistory/index.jsx, /src/views/BakeSawMatching/index.jsx, /src/views/RptMaterialHis/index.jsx, /src/views/SMT/MaterialSMT(PCB_or_LOT)/index.jsx, /src/views/TempStatus/index.jsx, /src/views/TempStatus/components/EquipmentInfoCard.jsx, /src/views/MonitorDevice/index.jsx, /src/views/Viewer-Emap/index.jsx, /src/views/MatchingLotBmuLotSip/index.jsx, /src/views/Login/PermissionForm.jsx, /src/views/Login/Register.jsx
+11:16:41 AM [vite] hmr update /src/views/Login/AuthLogin.jsx, /src/index.css, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/SETTING/SettingBobcat1/index.jsx, /src/views/AgingHistory/index.jsx, /src/views/BmuHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/QrcodeAoi/index.jsx, /src/views/QrcodeAoi/Table/BcrDetailModal.jsx, /src/views/CheckBincodeUpacking/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/components/TestDataSummary.jsx, /src/views/SEMIREPORT/SemiMoldHis/index.jsx, /src/views/SEMIREPORT/SemiImageInspec/index.jsx, /src/views/SEMIREPORT/SemimarkingHis/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx, /src/views/BINCODEHIS/index.jsx, /src/views/SEMIREPORT/NVTTransmissinonHis/index.jsx, /src/views/PSGINSPECTTION/PsgSpiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgSpiImageInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiImageInspection/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/components/SeachLog.jsx, /src/views/SEMIREPORT/SemiSpiAoiHis/index.jsx, /src/views/SEMIREPORT/QrHistory/index.jsx, /src/views/Inquiry/MovementHistory/index.jsx, /src/views/Inquiry/DeviceOperationInquiry/index.jsx, /src/views/SEMIREPORT/SemiFPCBHis/index.jsx, /src/views/BenHistory/index.jsx, /src/views/JigHistory/index.jsx, /src/views/MoldHistory/index.jsx, /src/views/SEMIREPORT/SemiSpiInspec/index.jsx, /src/views/SipBmuLot/index.jsx, /src/views/QrSipLotHistory/index.jsx, /src/views/SEMIREPORT/OQC2QtyCheck/index.jsx, /src/views/SEMIREPORT/SemiUfHis/index.jsx, /src/views/SawHistory/index.jsx, /src/views/AutoDefluxHistory/index.jsx, /src/views/BakeSawMatching/index.jsx, /src/views/RptMaterialHis/index.jsx, /src/views/SMT/MaterialSMT(PCB_or_LOT)/index.jsx, /src/views/TempStatus/index.jsx, /src/views/TempStatus/components/EquipmentInfoCard.jsx, /src/views/MonitorDevice/index.jsx, /src/views/Viewer-Emap/index.jsx, /src/views/MatchingLotBmuLotSip/index.jsx, /src/views/Login/PermissionForm.jsx, /src/views/Login/Register.jsx
+11:16:53 AM [vite] hmr update /src/views/Login/AuthLogin.jsx, /src/index.css, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/SETTING/SettingBobcat1/index.jsx, /src/views/AgingHistory/index.jsx, /src/views/BmuHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/QrcodeAoi/index.jsx, /src/views/QrcodeAoi/Table/BcrDetailModal.jsx, /src/views/CheckBincodeUpacking/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/components/TestDataSummary.jsx, /src/views/SEMIREPORT/SemiMoldHis/index.jsx, /src/views/SEMIREPORT/SemiImageInspec/index.jsx, /src/views/SEMIREPORT/SemimarkingHis/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx, /src/views/BINCODEHIS/index.jsx, /src/views/SEMIREPORT/NVTTransmissinonHis/index.jsx, /src/views/PSGINSPECTTION/PsgSpiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgSpiImageInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiImageInspection/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/components/SeachLog.jsx, /src/views/SEMIREPORT/SemiSpiAoiHis/index.jsx, /src/views/SEMIREPORT/QrHistory/index.jsx, /src/views/Inquiry/MovementHistory/index.jsx, /src/views/Inquiry/DeviceOperationInquiry/index.jsx, /src/views/SEMIREPORT/SemiFPCBHis/index.jsx, /src/views/BenHistory/index.jsx, /src/views/JigHistory/index.jsx, /src/views/MoldHistory/index.jsx, /src/views/SEMIREPORT/SemiSpiInspec/index.jsx, /src/views/SipBmuLot/index.jsx, /src/views/QrSipLotHistory/index.jsx, /src/views/SEMIREPORT/OQC2QtyCheck/index.jsx, /src/views/SEMIREPORT/SemiUfHis/index.jsx, /src/views/SawHistory/index.jsx, /src/views/AutoDefluxHistory/index.jsx, /src/views/BakeSawMatching/index.jsx, /src/views/RptMaterialHis/index.jsx, /src/views/SMT/MaterialSMT(PCB_or_LOT)/index.jsx, /src/views/TempStatus/index.jsx, /src/views/TempStatus/components/EquipmentInfoCard.jsx, /src/views/MonitorDevice/index.jsx, /src/views/Viewer-Emap/index.jsx, /src/views/MatchingLotBmuLotSip/index.jsx, /src/views/Login/PermissionForm.jsx, /src/views/Login/Register.jsx
+11:16:56 AM [vite] hmr update /src/views/Login/AuthLogin.jsx, /src/index.css, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/SETTING/SettingBobcat1/index.jsx, /src/views/AgingHistory/index.jsx, /src/views/BmuHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/QrcodeAoi/index.jsx, /src/views/QrcodeAoi/Table/BcrDetailModal.jsx, /src/views/CheckBincodeUpacking/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/components/TestDataSummary.jsx, /src/views/SEMIREPORT/SemiMoldHis/index.jsx, /src/views/SEMIREPORT/SemiImageInspec/index.jsx, /src/views/SEMIREPORT/SemimarkingHis/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx, /src/views/BINCODEHIS/index.jsx, /src/views/SEMIREPORT/NVTTransmissinonHis/index.jsx, /src/views/PSGINSPECTTION/PsgSpiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgSpiImageInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiImageInspection/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/components/SeachLog.jsx, /src/views/SEMIREPORT/SemiSpiAoiHis/index.jsx, /src/views/SEMIREPORT/QrHistory/index.jsx, /src/views/Inquiry/MovementHistory/index.jsx, /src/views/Inquiry/DeviceOperationInquiry/index.jsx, /src/views/SEMIREPORT/SemiFPCBHis/index.jsx, /src/views/BenHistory/index.jsx, /src/views/JigHistory/index.jsx, /src/views/MoldHistory/index.jsx, /src/views/SEMIREPORT/SemiSpiInspec/index.jsx, /src/views/SipBmuLot/index.jsx, /src/views/QrSipLotHistory/index.jsx, /src/views/SEMIREPORT/OQC2QtyCheck/index.jsx, /src/views/SEMIREPORT/SemiUfHis/index.jsx, /src/views/SawHistory/index.jsx, /src/views/AutoDefluxHistory/index.jsx, /src/views/BakeSawMatching/index.jsx, /src/views/RptMaterialHis/index.jsx, /src/views/SMT/MaterialSMT(PCB_or_LOT)/index.jsx, /src/views/TempStatus/index.jsx, /src/views/TempStatus/components/EquipmentInfoCard.jsx, /src/views/MonitorDevice/index.jsx, /src/views/Viewer-Emap/index.jsx, /src/views/MatchingLotBmuLotSip/index.jsx, /src/views/Login/PermissionForm.jsx, /src/views/Login/Register.jsx
+11:17:04 AM [vite] hmr update /src/views/Login/AuthLogin.jsx, /src/index.css, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/SETTING/SettingBobcat1/index.jsx, /src/views/AgingHistory/index.jsx, /src/views/BmuHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/QrcodeAoi/index.jsx, /src/views/QrcodeAoi/Table/BcrDetailModal.jsx, /src/views/CheckBincodeUpacking/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/components/TestDataSummary.jsx, /src/views/SEMIREPORT/SemiMoldHis/index.jsx, /src/views/SEMIREPORT/SemiImageInspec/index.jsx, /src/views/SEMIREPORT/SemimarkingHis/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx, /src/views/BINCODEHIS/index.jsx, /src/views/SEMIREPORT/NVTTransmissinonHis/index.jsx, /src/views/PSGINSPECTTION/PsgSpiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgSpiImageInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiImageInspection/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/components/SeachLog.jsx, /src/views/SEMIREPORT/SemiSpiAoiHis/index.jsx, /src/views/SEMIREPORT/QrHistory/index.jsx, /src/views/Inquiry/MovementHistory/index.jsx, /src/views/Inquiry/DeviceOperationInquiry/index.jsx, /src/views/SEMIREPORT/SemiFPCBHis/index.jsx, /src/views/BenHistory/index.jsx, /src/views/JigHistory/index.jsx, /src/views/MoldHistory/index.jsx, /src/views/SEMIREPORT/SemiSpiInspec/index.jsx, /src/views/SipBmuLot/index.jsx, /src/views/QrSipLotHistory/index.jsx, /src/views/SEMIREPORT/OQC2QtyCheck/index.jsx, /src/views/SEMIREPORT/SemiUfHis/index.jsx, /src/views/SawHistory/index.jsx, /src/views/AutoDefluxHistory/index.jsx, /src/views/BakeSawMatching/index.jsx, /src/views/RptMaterialHis/index.jsx, /src/views/SMT/MaterialSMT(PCB_or_LOT)/index.jsx, /src/views/TempStatus/index.jsx, /src/views/TempStatus/components/EquipmentInfoCard.jsx, /src/views/MonitorDevice/index.jsx, /src/views/Viewer-Emap/index.jsx, /src/views/MatchingLotBmuLotSip/index.jsx, /src/views/Login/PermissionForm.jsx, /src/views/Login/Register.jsx
+11:17:08 AM [vite] hmr update /src/views/Login/AuthLogin.jsx, /src/index.css, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/SETTING/SettingBobcat1/index.jsx, /src/views/AgingHistory/index.jsx, /src/views/BmuHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/QrcodeAoi/index.jsx, /src/views/QrcodeAoi/Table/BcrDetailModal.jsx, /src/views/CheckBincodeUpacking/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/components/TestDataSummary.jsx, /src/views/SEMIREPORT/SemiMoldHis/index.jsx, /src/views/SEMIREPORT/SemiImageInspec/index.jsx, /src/views/SEMIREPORT/SemimarkingHis/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx, /src/views/BINCODEHIS/index.jsx, /src/views/SEMIREPORT/NVTTransmissinonHis/index.jsx, /src/views/PSGINSPECTTION/PsgSpiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgSpiImageInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiImageInspection/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/components/SeachLog.jsx, /src/views/SEMIREPORT/SemiSpiAoiHis/index.jsx, /src/views/SEMIREPORT/QrHistory/index.jsx, /src/views/Inquiry/MovementHistory/index.jsx, /src/views/Inquiry/DeviceOperationInquiry/index.jsx, /src/views/SEMIREPORT/SemiFPCBHis/index.jsx, /src/views/BenHistory/index.jsx, /src/views/JigHistory/index.jsx, /src/views/MoldHistory/index.jsx, /src/views/SEMIREPORT/SemiSpiInspec/index.jsx, /src/views/SipBmuLot/index.jsx, /src/views/QrSipLotHistory/index.jsx, /src/views/SEMIREPORT/OQC2QtyCheck/index.jsx, /src/views/SEMIREPORT/SemiUfHis/index.jsx, /src/views/SawHistory/index.jsx, /src/views/AutoDefluxHistory/index.jsx, /src/views/BakeSawMatching/index.jsx, /src/views/RptMaterialHis/index.jsx, /src/views/SMT/MaterialSMT(PCB_or_LOT)/index.jsx, /src/views/TempStatus/index.jsx, /src/views/TempStatus/components/EquipmentInfoCard.jsx, /src/views/MonitorDevice/index.jsx, /src/views/Viewer-Emap/index.jsx, /src/views/MatchingLotBmuLotSip/index.jsx, /src/views/Login/PermissionForm.jsx, /src/views/Login/Register.jsx
+11:17:10 AM [vite] hmr update /src/views/Login/AuthLogin.jsx, /src/index.css, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/SETTING/SettingBobcat1/index.jsx, /src/views/AgingHistory/index.jsx, /src/views/BmuHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/QrcodeAoi/index.jsx, /src/views/QrcodeAoi/Table/BcrDetailModal.jsx, /src/views/CheckBincodeUpacking/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/components/TestDataSummary.jsx, /src/views/SEMIREPORT/SemiMoldHis/index.jsx, /src/views/SEMIREPORT/SemiImageInspec/index.jsx, /src/views/SEMIREPORT/SemimarkingHis/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx, /src/views/BINCODEHIS/index.jsx, /src/views/SEMIREPORT/NVTTransmissinonHis/index.jsx, /src/views/PSGINSPECTTION/PsgSpiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgSpiImageInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiImageInspection/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/components/SeachLog.jsx, /src/views/SEMIREPORT/SemiSpiAoiHis/index.jsx, /src/views/SEMIREPORT/QrHistory/index.jsx, /src/views/Inquiry/MovementHistory/index.jsx, /src/views/Inquiry/DeviceOperationInquiry/index.jsx, /src/views/SEMIREPORT/SemiFPCBHis/index.jsx, /src/views/BenHistory/index.jsx, /src/views/JigHistory/index.jsx, /src/views/MoldHistory/index.jsx, /src/views/SEMIREPORT/SemiSpiInspec/index.jsx, /src/views/SipBmuLot/index.jsx, /src/views/QrSipLotHistory/index.jsx, /src/views/SEMIREPORT/OQC2QtyCheck/index.jsx, /src/views/SEMIREPORT/SemiUfHis/index.jsx, /src/views/SawHistory/index.jsx, /src/views/AutoDefluxHistory/index.jsx, /src/views/BakeSawMatching/index.jsx, /src/views/RptMaterialHis/index.jsx, /src/views/SMT/MaterialSMT(PCB_or_LOT)/index.jsx, /src/views/TempStatus/index.jsx, /src/views/TempStatus/components/EquipmentInfoCard.jsx, /src/views/MonitorDevice/index.jsx, /src/views/Viewer-Emap/index.jsx, /src/views/MatchingLotBmuLotSip/index.jsx, /src/views/Login/PermissionForm.jsx, /src/views/Login/Register.jsx
+11:17:14 AM [vite] hmr update /src/views/Login/AuthLogin.jsx, /src/index.css, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/SETTING/SettingBobcat1/index.jsx, /src/views/AgingHistory/index.jsx, /src/views/BmuHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/QrcodeAoi/index.jsx, /src/views/QrcodeAoi/Table/BcrDetailModal.jsx, /src/views/CheckBincodeUpacking/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/index.jsx, /src/views/SEMIREPORT/TestFuntionHisBK/components/TestDataSummary.jsx, /src/views/SEMIREPORT/SemiMoldHis/index.jsx, /src/views/SEMIREPORT/SemiImageInspec/index.jsx, /src/views/SEMIREPORT/SemimarkingHis/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx, /src/views/BINCODEHIS/index.jsx, /src/views/SEMIREPORT/NVTTransmissinonHis/index.jsx, /src/views/PSGINSPECTTION/PsgSpiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgSpiImageInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiInspection/index.jsx, /src/views/PSGINSPECTTION/PsgAoiImageInspection/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/index.jsx, /src/views/SEMIREPORT/AgentMakeQrCode/components/SeachLog.jsx, /src/views/SEMIREPORT/SemiSpiAoiHis/index.jsx, /src/views/SEMIREPORT/QrHistory/index.jsx, /src/views/Inquiry/MovementHistory/index.jsx, /src/views/Inquiry/DeviceOperationInquiry/index.jsx, /src/views/SEMIREPORT/SemiFPCBHis/index.jsx, /src/views/BenHistory/index.jsx, /src/views/JigHistory/index.jsx, /src/views/MoldHistory/index.jsx, /src/views/SEMIREPORT/SemiSpiInspec/index.jsx, /src/views/SipBmuLot/index.jsx, /src/views/QrSipLotHistory/index.jsx, /src/views/SEMIREPORT/OQC2QtyCheck/index.jsx, /src/views/SEMIREPORT/SemiUfHis/index.jsx, /src/views/SawHistory/index.jsx, /src/views/AutoDefluxHistory/index.jsx, /src/views/BakeSawMatching/index.jsx, /src/views/RptMaterialHis/index.jsx, /src/views/SMT/MaterialSMT(PCB_or_LOT)/index.jsx, /src/views/TempStatus/index.jsx, /src/views/TempStatus/components/EquipmentInfoCard.jsx, /src/views/MonitorDevice/index.jsx, /src/views/Viewer-Emap/index.jsx, /src/views/MatchingLotBmuLotSip/index.jsx, /src/views/Login/PermissionForm.jsx, /src/views/Login/Register.jsx
+11:19:09 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+11:19:15 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+11:19:17 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+11:19:23 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+11:23:03 AM [vite] vite.config.mjs changed, restarting server...
+11:23:03 AM [vite] server restarted.
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+11:23:13 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+11:23:23 AM [vite] vite.config.mjs changed, restarting server...
+11:23:23 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+11:23:23 AM [vite] server restarted.
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+11:26:04 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+11:26:18 AM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+1:01:26 PM [vite] hmr update /src/views/AgingHistory/index.jsx, /src/index.css, /src/views/BmuHistory/index.jsx, /src/views/SipHistory/index.jsx, /src/views/ToolHistory/index.jsx, /src/views/Login/AuthLogin.jsx, /src/views/TestFunTionHis/index.jsx, /src/views/SETTING/ManageMenu/index.jsx, /src/views/Dashboard/Default/index.jsx, /src/views/TestBobcad/index.jsx, /src/views/ShipTraceReportQr/index.jsx
+1:01:26 PM [vite] vite.config.mjs changed, restarting server...
+1:01:26 PM [vite] hmr update /src/views/MatchingLotBmuLotSip/index.jsx, /src/index.css
+1:01:26 PM [vite] server restarted.
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+6:55:36 PM [vite] warning: Duplicate key "color" in object literal
+218|            padding: '0 4px',
+219|            fontSize: 12,
+220|            color: '#1677ff',
+   |            ^
+221|            lineHeight: 1,
+222|            zIndex: 2,
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/DeviceOperationInquiry/index.jsx
+6:55:36 PM [vite] warning: Duplicate key "lineHeight" in object literal
+219|            fontSize: 12,
+220|            color: '#1677ff',
+221|            lineHeight: 1,
+   |            ^
+222|            zIndex: 2,
+223|            pointerEvents: 'none'
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/DeviceOperationInquiry/index.jsx
+7:57:48 AM [vite] http proxy error: /api/matchingBMUSIPLOT
+Error: connect EHOSTUNREACH 192.168.60.146:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+8:36:26 AM [vite] warning: Duplicate key "color" in object literal
+637|            padding: '0 4px',
+638|            fontSize: 12,
+639|            color: '#1677ff',
+   |            ^
+640|            lineHeight: 1,
+641|            zIndex: 2,
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/MovementHistory/index.jsx
+8:36:26 AM [vite] warning: Duplicate key "lineHeight" in object literal
+638|            fontSize: 12,
+639|            color: '#1677ff',
+640|            lineHeight: 1,
+   |            ^
+641|            zIndex: 2,
+642|            pointerEvents: 'none'
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/MovementHistory/index.jsx
+9:18:33 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+9:18:47 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx
+9:24:24 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:24:34 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:24:38 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:24:45 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:24:47 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:24:52 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:24:55 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:25:03 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:25:06 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:25:12 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:25:14 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:25:23 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:25:43 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:25:57 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:26:12 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:26:15 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:26:22 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:26:37 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:26:45 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:26:53 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:26:58 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:27:01 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:27:47 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:27:51 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:27:54 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:01 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:03 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:06 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:11 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:13 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:16 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:18 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:40 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:42 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:44 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:28:45 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:29:31 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:29:36 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:29:37 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:29:46 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:29:49 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:32:48 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:33:00 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:35:26 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:35:29 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:35:33 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:36:06 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:36:09 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:38:00 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:38:08 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:38:11 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:38:52 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:38:56 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:39:02 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:39:09 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:39:21 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:39:27 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:39:30 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:39:34 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:39:56 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/BcrDetailModal.jsx, /src/index.css
+9:40:00 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/index.jsx, /src/index.css
+9:40:16 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:40:19 AM [vite] hmr update /src/views/SEMIREPORT/3rdAoiReport/Table/3rdAoiTable.jsx, /src/index.css
+9:40:56 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx
+9:41:00 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx
+9:41:03 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx
+9:41:04 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx
+10:54:48 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx, /src/views/Login/PermissionForm.jsx
+10:54:50 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+10:55:04 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+10:55:06 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+10:55:08 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+10:55:09 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+10:55:27 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+10:55:47 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+10:55:48 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+10:55:48 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx, /src/views/Login/PermissionForm.jsx
+10:57:00 AM [vite] hmr update /src/views/SETTING/PermissionManagement/index.jsx, /src/index.css
+10:57:01 AM [vite] hmr update /src/layout/MainLayout/Sidebar/index.jsx, /src/index.css, /src/layout/MainLayout/Header/index.jsx, /src/views/Login/PermissionForm.jsx
+10:57:02 AM [vite] hmr update /src/index.css, /src/layout/MainLayout/DynamicTabs/index.jsx
+3:24:37 PM [vite] ✨ new dependencies optimized: @mui/icons-material/AddCircleOutline
+3:24:37 PM [vite] ✨ optimized dependencies changed. reloading
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+3:25:53 PM [vite] warning: Duplicate key "color" in object literal
+218|            padding: '0 4px',
+219|            fontSize: 12,
+220|            color: '#1677ff',
+   |            ^
+221|            lineHeight: 1,
+222|            zIndex: 2,
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/DeviceOperationInquiry/index.jsx
+3:25:53 PM [vite] warning: Duplicate key "lineHeight" in object literal
+219|            fontSize: 12,
+220|            color: '#1677ff',
+221|            lineHeight: 1,
+   |            ^
+222|            zIndex: 2,
+223|            pointerEvents: 'none'
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/DeviceOperationInquiry/index.jsx
+8:39:39 AM [vite] warning: Duplicate key "color" in object literal
+637|            padding: '0 4px',
+638|            fontSize: 12,
+639|            color: '#1677ff',
+   |            ^
+640|            lineHeight: 1,
+641|            zIndex: 2,
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/MovementHistory/index.jsx
+8:39:39 AM [vite] warning: Duplicate key "lineHeight" in object literal
+638|            fontSize: 12,
+639|            color: '#1677ff',
+640|            lineHeight: 1,
+   |            ^
+641|            zIndex: 2,
+642|            pointerEvents: 'none'
+
+  Plugin: vite:esbuild
+  File: /root/MESREPORT/MESREPORT/frontend1/src/views/Inquiry/MovementHistory/index.jsx

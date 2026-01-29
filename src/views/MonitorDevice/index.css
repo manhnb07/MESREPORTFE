@@ -1,0 +1,139 @@
+.monitor-device-layout {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.monitor-device-content {
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.monitor-device-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 16px 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.header-content {
+  flex: 1;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+  gap: 16px;
+}
+
+.header-icon {
+  font-size: 40px;
+  margin-right: 20px;
+  color: #fff;
+  filter: drop-shadow(0 2px 8px rgba(24,144,255,0.18));
+}
+
+.header-title-text {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #fff 60%, #bae7ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 2px 8px rgba(24,144,255,0.10);
+  line-height: 1.1;
+}
+
+.header-underline {
+  width: 60px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #1890ff 0%, #52c41a 100%);
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+.header-content .ant-typography {
+  margin-bottom: 0;
+  color: #e6f7ff;
+  font-size: 1rem;
+  font-weight: 400;
+  text-shadow: 0 1px 4px rgba(24,144,255,0.10);
+}
+
+/* Tabs styling */
+.monitor-device-content .ant-tabs {
+  margin: 0 16px 16px 16px;
+}
+
+.monitor-device-content .ant-tabs-tab {
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+.monitor-device-content .ant-tabs-content-holder {
+  padding: 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .monitor-device-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 12px 8px;
+  }
+  .header-title {
+    justify-content: center;
+    gap: 10px;
+  }
+  .header-icon {
+    font-size: 28px;
+    margin-right: 8px;
+  }
+  .header-title-text {
+    font-size: 1.3rem;
+  }
+  .header-underline {
+    width: 40px;
+    height: 3px;
+    margin-top: 6px;
+  }
+  .monitor-device-content .ant-tabs {
+    margin: 0 12px 12px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-title-text {
+    font-size: 1.1rem;
+  }
+  .header-underline {
+    width: 28px;
+    height: 2px;
+    margin-top: 4px;
+  }
+  .monitor-device-content .ant-tabs {
+    margin: 0 8px 8px 8px;
+  }
+}
+
+/* Custom scrollbar for the entire page */
+.monitor-device-layout::-webkit-scrollbar {
+  width: 6px;
+}
+.monitor-device-layout::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+.monitor-device-layout::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+.monitor-device-layout::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+} 

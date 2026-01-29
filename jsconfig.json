@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "commonjs",
+    "baseUrl": "src",
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*", "../backendjs/data/Equipmentspi.json"],
+  "exclude": ["node_modules"]
+}
